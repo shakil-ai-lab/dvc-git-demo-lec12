@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = C:\Users\sanja\AppData\Local\Temp/shakil-dvc-storage
